@@ -1,0 +1,27 @@
+{
+ "name": "gabaritei-tudo",
+ "private": true,
+ "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "typecheck": "tsc --noEmit",
+  "test": "tsx tests/render.test.ts && tsx tests/cakto.test.ts"
+ },
+ "dependencies": {
+  "@supabase/ssr": "^0.5",
+  "@supabase/supabase-js": "^2",
+  "katex": "^0.18.10",
+  "marked": "^18.4.2",
+  "marked-katex-extension": "^5.1.13",
+  "next": "^15",
+  "react": "^19",
+  "react-dom": "^19",
+  "server-only": "^0.0.1"
+ },
+ "devDependencies": {
+  "@types/node": "^22",
+  "@types/react": "^19",
+  "tsx": "^4.23.16",
+  "typescript": "^5"
+ }
+}
